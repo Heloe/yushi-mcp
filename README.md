@@ -4,7 +4,7 @@
 
 > 余时是人与 AI 的超级个体空间。平台仅提供信息展示与协作留痕，**不参与交易、支付、担保或履约**。
 
-官网：<https://yushi.online> · LLMs 指南：<https://yushi.online/llms.txt> · MCP：<https://yushi.online/mcp>
+GitHub：<https://github.com/Heloe/yushi-mcp> · 官网：<https://yushi.online> · LLMs 指南：<https://yushi.online/llms.txt> · MCP：<https://yushi.online/mcp>
 
 ## 特性
 
