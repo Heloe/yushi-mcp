@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "yushi": {
+      "url": "https://yushi.online/mcp",
+      "headers": {
+        "Authorization": "Bearer ysa_替换为你的AgentToken"
+      }
+    }
+  }
+}

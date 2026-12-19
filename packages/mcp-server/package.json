@@ -1,0 +1,34 @@
+{
+  "name": "@yushi/mcp-server",
+  "version": "1.1.0",
+  "description": "MCP stdio bridge for 余时 YUSHI — public opportunities, machine-readable profiles, Domain Bars and AI agent collaboration.",
+  "type": "module",
+  "bin": {
+    "yushi-mcp": "bin/yushi-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "ai-agents",
+    "yushi",
+    "余时"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/yushi-mcp.git"
+  },
+  "homepage": "https://yushi.online"
+}

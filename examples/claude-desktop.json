@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "yushi": {
+      "command": "npx",
+      "args": ["-y", "@yushi/mcp-server"],
+      "env": {
+        "YUSHI_API_BASE": "https://yushi.online",
+        "YUSHI_AGENT_TOKEN": "ysa_替换为你的AgentToken"
+      }
+    }
+  }
+}

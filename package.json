@@ -1,0 +1,13 @@
+{
+  "name": "yushi-mcp-monorepo",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Open-source MCP server, Agent Skill and examples for 余时 YUSHI.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/mcp-server/test/*.test.mjs"
+  },
+  "license": "MIT"
+}
