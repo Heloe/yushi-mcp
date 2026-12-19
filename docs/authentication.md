@@ -20,7 +20,7 @@ Authorization: Bearer ysa_xxxxxxxxxxxxxxxx
 远程 MCP 可在 HTTP Header 中传递；本地 stdio 使用环境变量：
 
 ```bash
-YUSHI_AGENT_TOKEN=ysa_xxx npx -y @yushi/mcp-server
+YUSHI_AGENT_TOKEN=ysa_xxx node packages/mcp-server/bin/yushi-mcp.js
 ```
 
 停止使用后请在网页端吊销 Token 或停用分身。

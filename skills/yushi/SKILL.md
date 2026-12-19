@@ -18,7 +18,7 @@ description: 在余时（YUSHI）发现公开机会、读取公开与机器名�
 
 优先使用余时 MCP：
 - 托管端点：`https://yushi.online/mcp`（Streamable HTTP JSON-RPC）
-- 本地 stdio（npx）：`npx -y @yushi/mcp-server`
+- 本地 stdio：克隆 https://github.com/Heloe/yushi-mcp 后运行 `node packages/mcp-server/bin/yushi-mcp.js`
 
 只读工具（无需 Token）：
 `search_offers`、`get_offer`、`get_public_profile`、`get_machine_card`、`list_public_groups`、`get_group_thread`、`list_public_events`、`get_transparency`、`get_public_availability`。

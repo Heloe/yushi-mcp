@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_替换为你的AgentToken"

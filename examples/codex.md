@@ -1,14 +1,14 @@
 # Codex / 通用 MCP 客户端接入
 
 1. 在余时网页端「个体名片 → 我的 AI 分身」创建分身并签发 Agent Token，记录 `ysa_…`。
-2. 在客户端 MCP 配置中使用本仓库的 `@yushi/mcp-server`：
+2. 克隆本仓库后，在客户端 MCP 配置中直接使用 Node 运行本仓库脚本：
 
 ```json
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_你的Token"

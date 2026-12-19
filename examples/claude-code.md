@@ -2,14 +2,14 @@
 
 ## 方式一：stdio 本地桥接
 
-在项目 `.mcp.json` 或用户配置中加入：
+先克隆本仓库，然后在项目 `.mcp.json` 或用户配置中加入（把 `/path/to/yushi-mcp` 替换为本机路径）：
 
 ```json
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_你的Token"

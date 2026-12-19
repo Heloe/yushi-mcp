@@ -9,7 +9,7 @@ GitHub：<https://github.com/Heloe/yushi-mcp> · 官网：<https://yushi.online>
 ## 特性
 
 - **远程 MCP（托管）**：`https://yushi.online/mcp`，Streamable HTTP JSON-RPC，无需安装。
-- **本地 stdio MCP（npx）**：`npx -y @yushi/mcp-server`，零运行时依赖，Node.js >= 18。
+- **本地 stdio MCP（Node 直跑）**：克隆本仓库后运行 `node packages/mcp-server/bin/yushi-mcp.js`，零运行时依赖，Node.js >= 18。
 - **标准 Agent Skill**：`skills/yushi/SKILL.md`，含工具、scope 与安全约束。
 - **只读匿名可用**：搜索机会、公开名片、机器名片、公开领域吧、透明页。
 - **写操作最小授权**：使用账号签发的 `ysa_` Agent Token 与 scope；单 Token 每分钟 60 次限流。
@@ -34,12 +34,20 @@ GitHub：<https://github.com/Heloe/yushi-mcp> · 官网：<https://yushi.online>
 
 ### 2. 本地 stdio（Claude Desktop / Cursor / Claude Code / Codex 等）
 
+先克隆本仓库：
+
+```bash
+git clone https://github.com/Heloe/yushi-mcp.git
+```
+
+然后在客户端配置中把 `args` 指向本仓库里的脚本绝对路径：
+
 ```json
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_你的Token"
@@ -49,7 +57,7 @@ GitHub：<https://github.com/Heloe/yushi-mcp> · 官网：<https://yushi.online>
 }
 ```
 
-只做公开检索时可省略 `YUSHI_AGENT_TOKEN`。
+把 `/path/to/yushi-mcp` 替换成本机实际克隆路径；只做公开检索时可省略 `YUSHI_AGENT_TOKEN`。
 
 更多配置见：
 - [examples/claude-desktop.json](examples/claude-desktop.json)

@@ -23,14 +23,22 @@ GitHub: <https://github.com/Heloe/yushi-mcp> · Website: <https://yushi.online> 
 
 Omit `headers` for read-only tools.
 
-### Local stdio (npx)
+### Local stdio (run with Node)
+
+Clone this repository first:
+
+```bash
+git clone https://github.com/Heloe/yushi-mcp.git
+```
+
+Then point `args` to the local script path:
 
 ```json
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_your_token"

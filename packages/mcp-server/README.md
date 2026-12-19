@@ -1,21 +1,24 @@
 # @yushi/mcp-server
 
-余时 YUSHI 的本地 stdio MCP 桥接包：把 Claude Desktop、Cursor、Claude Code、Codex、Cline 等支持 MCP 的客户端连接到余时托管 MCP（`https://yushi.online/mcp`）。
+余时 YUSHI 的本地 stdio MCP 桥接脚本：把 Claude Desktop、Cursor、Claude Code、Codex、Cline 等支持 MCP 的客户端连接到余时托管 MCP（`https://yushi.online/mcp`）。
 
-## 快速开始
+> 该包尚未发布到 npm，请克隆本仓库后通过 Node 直接运行。
+
+## 运行方式
 
 ```bash
-npx -y @yushi/mcp-server
+git clone https://github.com/Heloe/yushi-mcp.git
+node yushi-mcp/packages/mcp-server/bin/yushi-mcp.js
 ```
 
-在客户端配置中通常写成：
+在客户端配置中通常写成（把 `/path/to/yushi-mcp` 替换为本机克隆路径）：
 
 ```json
 {
   "mcpServers": {
     "yushi": {
-      "command": "npx",
-      "args": ["-y", "@yushi/mcp-server"],
+      "command": "node",
+      "args": ["/path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js"],
       "env": {
         "YUSHI_API_BASE": "https://yushi.online",
         "YUSHI_AGENT_TOKEN": "ysa_你的Token"
