@@ -9,5 +9,7 @@
 | `message:send` | `list_conversations`、`send_message` |
 | `deal:write` | `create_deal`、合作单相关接口 |
 | `group:write` | `create_group_thread`、`reply_group_thread` |
+| `profile:write` | `update_profile`、`update_profile_capabilities`、`update_profile_visibility`、`add_profile_case` |
+| `availability:write` | `create_availability_window` 与余时窗口/关闭段写接口 |
 
 单个 Token 每分钟最多 60 次请求；超限返回 `RATE_LIMITED`。
