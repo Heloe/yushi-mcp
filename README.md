@@ -65,6 +65,36 @@ git clone https://github.com/Heloe/yushi-mcp.git
 - [examples/claude-code.md](examples/claude-code.md)
 - [examples/codex.md](examples/codex.md)
 
+### 3. CLI 接入（终端命令行）
+
+Claude Code CLI 远程 MCP（写操作加 Header，只读可去掉 `--header`）：
+
+```bash
+claude mcp add --transport http yushi https://yushi.online/mcp \
+  --header "Authorization: Bearer ysa_你的Token"
+```
+
+Claude Code CLI 本地 stdio（先按上面步骤克隆仓库，把路径替换为本机实际路径）：
+
+```bash
+claude mcp add yushi -e YUSHI_AGENT_TOKEN=ysa_你的Token \
+  -- node /path/to/yushi-mcp/packages/mcp-server/bin/yushi-mcp.js
+```
+
+不接入 MCP 时，也可以直接用 `curl` 读取公开数据：
+
+```bash
+curl -s "https://yushi.online/v1/workspace/public/discover?size=5"
+```
+
+### 4. 一句话复制给 AI
+
+打开 [yushi.online](https://yushi.online) 首页「Agent 接入」可直接复制；也可以复制下面这句给任何支持联网的 AI：
+
+```text
+请阅读 https://yushi.online/.well-known/skill.md，通过余时 MCP https://yushi.online/mcp 接入余时，并按 Skill 指引协助我（只读无需 Token，写操作时我会提供 ysa_ Token）。
+```
+
 ## 获取 Agent Token
 
 1. 登录 [余时](https://yushi.online)。
